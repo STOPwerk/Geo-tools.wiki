@@ -2,12 +2,12 @@
 Gereedschap om met [geografische informatieobjecten](https://koop.gitlab.io/STOP/voorinzage/standaard-preview-b/gio-intro.html) (GIO's) uit [STOP](https://koop.gitlab.io/STOP/voorinzage/standaard-preview-b/) om te kunnen gaan. Laat ook zien hoe de randvoorwaarden voor het muteren van GIO's ingevuld kunnen worden.
 
 ## Online
-De huidige versie is: `2022-11-22 23:38:29`.
+De huidige versie is: `2022-11-22 23:58:14`.
 
 Deze documentatie betreft een aantal [Python scripts](../broncode/geo-tools) die aan software leveranciers demonstreren hoe een GIO-wijziging bepaald en getoond kan worden. De scripts zijn online uit te voeren:
 
-- [Bepaling van een GIO-wijziging](https://404.vercel.app/gio_wijziging) uit twee versies van een GIO.
-- [Tonen van een GIO-wijziging](https://404.vercel.app/toon_gio_wijziging) die de geo-renvooi voor een GIO-wijziging toont.
+- [Bepaling van een GIO-wijziging](https://geo-tools.vercel.app/gio_wijziging) uit twee versies van een GIO.
+- [Tonen van een GIO-wijziging](https://geo-tools.vercel.app/toon_gio_wijziging) die de geo-renvooi voor een GIO-wijziging toont.
 
 De scripts sluiten aan bij de [beschrijving in STOP](https://koop.gitlab.io/STOP/voorinzage/standaard-preview-b/404.html).
 
